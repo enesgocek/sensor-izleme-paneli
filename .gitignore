@@ -1,0 +1,90 @@
+# ==========================================
+# Clean Directory & Comprehensive Security Rules
+# Endüstriyel Sensör Risk Analiz Portalı
+# ==========================================
+
+# Byte-compiled / Python artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# Pytest / Test Caches
+.pytest_cache/
+.coverage
+htmlcov/
+.coverage.*
+
+# Virtual Environments
+venv/
+.venv/
+env/
+ENV/
+venv.bak/
+
+# Spark / Streaming Runtime Checkpoints & State
+spark_checkpoint/
+.spark_checkpoint/
+checkpoint/
+*.checkpoint
+spark-warehouse/
+metastore_db/
+
+# Node / Frontend Build Artifacts & Dependencies
+node_modules/
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+dist/
+.vite/
+
+# Database / Local Storage Data & Volumes
+*.db
+*.sqlite
+*.sqlite3
+cassandra_data/
+zookeeper_data/
+kafka_data/
+
+# Logs & Temporary Files
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.tmp/
+tmp/
+*.pid
+*.seed
+*.pid.lock
+
+# OS & Editor Metadata
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Secrets, Environment & API Keys
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+*.crt
+*.csr
+id_rsa
+id_rsa.pub
+*.sec
+*.credentials
+config.json
+secret*.json
